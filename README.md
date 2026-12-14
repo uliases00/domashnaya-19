@@ -29,6 +29,7 @@
 
 ## 2. Реализация программы
 
+```c
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <locale.h>
@@ -90,7 +91,7 @@ int main()
 
     return 0;
 }
-
+```
 ## 3. Результаты работы программы
 
 Enter number of sessions: 2
